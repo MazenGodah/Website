@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "iHW2Cz7lVPo09iogXWJ6S"
+uri = "file://artifacts/atelier/public/images/category-caftans.png"
+type = "image"
+title = "Caftan category image"
+
+[[generated]]
+id = "qQhTQN7V-Q4QzSdPa_Nt-"
+uri = "file://artifacts/atelier/public/images/category-abayas.png"
+type = "image"
+title = "Abaya category image"
+
+[[generated]]
+id = "EFJ_Q9HPpbJb39SiJIpy8"
+uri = "file://artifacts/atelier/public/images/category-bags.png"
+type = "image"
+title = "Bags category image"
+
+[[generated]]
+id = "gJeqoKenBHM49520dYqfL"
+uri = "file://artifacts/atelier/public/images/category-dresses.png"
+type = "image"
+title = "Dresses category image"
+
+[[generated]]
+id = "H5ErPC63JMMIhUiVNjO25"
+uri = "file://artifacts/atelier/public/images/category-accessories.png"
+type = "image"
+title = "Accessories category image"
+
+[[generated]]
+id = "4PO0GxWdihVNavcIzK1bE"
+uri = "file://artifacts/atelier/public/images/product-caftan-1.png"
+type = "image"
+title = "Caftan product image 1"
+
+[[generated]]
+id = "yC7AWueI-whMa6rMmhxNL"
+uri = "file://artifacts/atelier/public/images/product-abaya-1.png"
+type = "image"
+title = "Abaya product image 1"
+
+[[generated]]
+id = "cIQDTZJFlndEozzIJk34_"
+uri = "file://artifacts/atelier/public/images/product-bag-1.png"
+type = "image"
+title = "Bag product image 1"
+
+[[generated]]
+id = "UtvxSOCxE46fvN6ES74oy"
+uri = "file://artifacts/atelier/public/images/product-dress-1.png"
+type = "image"
+title = "Dress product image 1"
+
+[[generated]]
+id = "mFZ7XS6R1BpaqXO9hROY6"
+uri = "file://artifacts/atelier/public/images/product-accessory-1.png"
+type = "image"
+title = "Accessory product image 1"

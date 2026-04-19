@@ -1,0 +1,118 @@
+Do not ask me any questions. Make all design, layout, navigation, color, typography, image style, and structure decisions yourself based on what works best for a premium women's atelier website. Use your own judgment to create the best possible user experience and the most elegant design. If there are multiple possible solutions, automatically choose the one that looks and works best. Complete the entire website fully without stopping for clarification.
+
+Create a simple, elegant, and premium full-stack website for a women's clothing atelier. The website should be fully responsive on mobile and desktop.
+
+The overall style should be feminine, luxurious, modern, and minimal.
+
+Use a premium color palette such as:
+- White
+- Beige
+- Soft pink
+- Black
+- Gold accents
+
+Use elegant Arabic-friendly typography and soft animations.
+
+The website structure should contain only these pages:
+
+1. Home
+2. Category Products
+3. Product Details
+4. Order
+5. Location / Contact
+
+HOME PAGE:
+The homepage should mainly display the main product categories in a visually elegant layout with large images.
+
+At the top create:
+- Atelier logo
+- Minimal navigation bar containing:
+  - Home
+  - Order
+  - Location
+
+Then create large category cards for the following categories:
+- Caftans
+- Abayas
+- Bags
+- Dresses
+- Accessories
+
+Each category card must contain:
+- Large beautiful image
+- Category title in both Arabic and English
+- Elegant hover effect
+- Clicking the card opens the page that contains all products in this category
+
+Examples:
+- Clicking “Bags” opens all bag products
+- Clicking “Abayas” opens all abaya products
+
+Below the categories, add:
+- A short elegant introduction about the atelier
+- A small section explaining why customers should choose this atelier
+- A footer containing:
+  - Phone number
+  - Instagram
+  - Facebook
+  - Address
+
+CATEGORY PRODUCTS PAGE:
+When a category is opened, create a beautiful page showing all products from that category.
+
+The page should include:
+- Large category title
+- Product grid layout
+
+Each product card should contain:
+- Product image
+- Product name
+- Short description
+- Price
+- “Order Now” button
+
+PRODUCT DETAILS PAGE:
+When the user opens a product, show:
+- Large main image
+- Additional product images
+- Product name
+- Price
+- Full description
+- Available sizes if needed
+- Available colors if needed
+- “Order Now” button
+
+ORDER PAGE:
+Do not create a full shopping cart system.
+
+Instead, when the user clicks “Order Now”, open a clean order form page that contains:
+- Product name automatically selected
+- Customer name
+- Phone number
+- Address
+- Quantity
+- Optional notes
+- Confirm Order button
+
+After submitting the form, show a success message:
+“Your order has been sent successfully”
+
+LOCATION / CONTACT PAGE:
+Create a contact page containing:
+- Atelier address
+- Embedded Google Maps location
+- Phone number
+- WhatsApp button
+- Instagram link
+- Facebook link
+
+Additional requirements:
+- Make the homepage very image-focused and elegant
+- Use large product photos throughout the site
+- Keep the design simple and not crowded
+- The website should feel similar to a luxury women's fashion boutique
+- Add smooth transitions and premium hover effects
+- Include realistic placeholder content and product images automatically
+- Create the backend and database structure needed for products and orders
+- Make the order form functional
+- Automatically choose the best layout and UI without asking me anything
