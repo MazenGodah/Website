@@ -1,0 +1,134 @@
+Also add a complete authentication system and modify the order flow as follows:
+
+Before entering the website for the first time, show a beautiful full-screen login / signup page with the same premium feminine design.
+
+The first page of the website must be:
+
+تسجيل الدخول | Login
+إنشاء حساب | Sign Up
+
+The user should be able to:
+- Log in if they already have an account
+- Create a new account if it is their first time
+- Continue using email only
+- Use a modern elegant Arabic form
+- Keep the entire page RTL
+
+Login form fields:
+- البريد الإلكتروني
+- كلمة المرور
+- زر: تسجيل الدخول
+
+Sign up form fields:
+- الاسم
+- البريد الإلكتروني
+- كلمة المرور
+- تأكيد كلمة المرور
+- زر: إنشاء حساب
+
+Also include:
+- نسيت كلمة المرور؟
+- Keep me logged in functionality
+- After successful login, redirect the user to the homepage
+
+Use a backend database for users, products, and orders.
+
+The website should contain hidden customer account functionality even if there is no visible “My Account” page.
+
+Each customer account should save:
+- Name
+- Email
+- Previous orders
+
+Do not create a visible “Order” page in the navigation bar.
+
+Instead, create a shopping cart icon in the top navigation bar.
+
+When the user clicks “اطلبي الآن” on any product:
+- Add the product to the cart
+- Show a small elegant cart popup confirmation
+- Then allow the user to open the cart page
+
+Create a Cart Page that contains:
+- Product image
+- Product name
+- Quantity selector
+- Price in جنيه مصري / EGP
+- Remove button
+- Total price
+- Button: إتمام الطلب
+
+When the user clicks “إتمام الطلب”, open the checkout page.
+
+CHECKOUT PAGE:
+The checkout page should ask for:
+- الاسم الكامل
+- رقم الهاتف
+- البريد الإلكتروني
+- المحافظة (dropdown list of all Egyptian governorates)
+- العنوان بالتفصيل
+
+The governorate dropdown must contain:
+- القاهرة
+- الجيزة
+- الإسكندرية
+- القليوبية
+- الشرقية
+- الدقهلية
+- البحيرة
+- الغربية
+- المنوفية
+- كفر الشيخ
+- الفيوم
+- بني سويف
+- المنيا
+- أسيوط
+- سوهاج
+- قنا
+- الأقصر
+- أسوان
+- البحر الأحمر
+- الوادي الجديد
+- مطروح
+- شمال سيناء
+- جنوب سيناء
+- بورسعيد
+- الإسماعيلية
+- السويس
+- دمياط
+
+Then include:
+- Order summary
+- Total price
+- Button: تأكيد الطلب
+
+After the user confirms the order:
+- Save the order in the database
+- Link it to the logged-in customer account
+- Show this Arabic message:
+  "تم تأكيد طلبك بنجاح"
+
+Then automatically send a purchase receipt email to the email address entered by the customer.
+
+The email should contain:
+- اسم العميل
+- رقم الطلب
+- المنتجات المطلوبة
+- الكمية
+- السعر الإجمالي
+- المحافظة
+- العنوان
+- تاريخ الطلب
+
+The email should have an elegant Arabic design matching the style of the atelier “Shaimaa El Moghery | شيماء المغري”.
+
+Use a real email sending system in the backend such as Nodemailer or another professional email service.
+
+The website should automatically create the necessary database tables for:
+- users
+- products
+- cart
+- orders
+- order_items
+
+Make all account, cart, checkout, and email functionality fully working without asking me any questions.

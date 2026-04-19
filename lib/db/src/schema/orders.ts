@@ -1,19 +1,17 @@
-import { pgTable, text, serial, integer, timestamp } from "drizzle-orm/pg-core";
+import { pgTable, text, serial, integer, real, timestamp } from "drizzle-orm/pg-core";
 import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod/v4";
-import { productsTable } from "./products";
+import { usersTable } from "./users";
 
 export const ordersTable = pgTable("orders", {
   id: serial("id").primaryKey(),
-  productId: integer("product_id").notNull().references(() => productsTable.id),
-  productName: text("product_name").notNull(),
-  customerName: text("customer_name").notNull(),
+  userId: integer("user_id").references(() => usersTable.id),
+  fullName: text("full_name").notNull(),
   phone: text("phone").notNull(),
+  email: text("email").notNull(),
+  governorate: text("governorate").notNull(),
   address: text("address").notNull(),
-  quantity: integer("quantity").notNull().default(1),
-  notes: text("notes"),
-  selectedSize: text("selected_size"),
-  selectedColor: text("selected_color"),
+  total: real("total").notNull().default(0),
   status: text("status").notNull().default("pending"),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });

@@ -1,12 +1,16 @@
 import { PageTransition } from "@/components/layout/page-transition";
-import { useListProducts, useListCategories } from "@workspace/api-client-react";
+import { useListProducts, useListCategories, useAddToCart, getGetCartQueryKey } from "@workspace/api-client-react";
 import { Link, useParams } from "wouter";
 import { motion } from "framer-motion";
+import { useQueryClient } from "@tanstack/react-query";
+import { useToast } from "@/hooks/use-toast";
 
 export default function Category() {
   const { slug } = useParams();
+  const queryClient = useQueryClient();
+  const { toast } = useToast();
+  const addToCartMutation = useAddToCart();
   
-  // Need to get category ID by slug to filter products
   const { data: categories = [] } = useListCategories();
   const category = categories.find(c => c.slug === slug);
   
@@ -14,6 +18,27 @@ export default function Category() {
     category ? { categoryId: category.id } : undefined,
     { query: { enabled: !!category } }
   );
+
+  const handleAddToCart = (e: React.MouseEvent, productId: number) => {
+    e.preventDefault();
+    e.stopPropagation();
+    
+    addToCartMutation.mutate({
+      data: {
+        productId,
+        quantity: 1
+      }
+    }, {
+      onSuccess: () => {
+        queryClient.invalidateQueries({ queryKey: getGetCartQueryKey() });
+        toast({
+          title: "تمت الإضافة إلى حقيبتك",
+          description: "تم إضافة المنتج بنجاح",
+          duration: 3000,
+        });
+      }
+    });
+  };
 
   if (!category && !isLoading) {
     return (
@@ -42,6 +67,7 @@ export default function Category() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
+            dir="rtl"
           >
             {category?.nameAr}
           </motion.h2>
@@ -84,21 +110,23 @@ export default function Category() {
                 <div className="flex flex-col flex-grow text-center">
                   <Link href={`/product/${product.id}`} className="group-hover:text-secondary lux-transition">
                     <h3 className="font-serif text-xl tracking-wide uppercase mb-2">{product.nameEn}</h3>
-                    <h4 className="font-arabic text-lg text-primary/80 mb-3">{product.nameAr}</h4>
+                    <h4 className="font-arabic text-lg text-primary/80 mb-3" dir="rtl">{product.nameAr}</h4>
                   </Link>
                   <p className="text-primary/60 text-sm line-clamp-2 mb-4 px-4 font-light">
                     {product.description}
                   </p>
                   <div className="mt-auto pt-4 flex flex-col items-center gap-4">
-                    <span className="font-mono text-sm tracking-widest">
-                      SAR {product.price.toLocaleString()}
+                    <span className="font-arabic text-sm tracking-widest" dir="rtl">
+                      {product.price.toLocaleString()} جنيه
                     </span>
-                    <Link 
-                      href={`/order?productId=${product.id}&productName=${encodeURIComponent(product.nameEn)}`}
-                      className="text-xs uppercase tracking-[0.2em] border-b border-primary/30 pb-1 hover:text-secondary hover:border-secondary lux-transition"
+                    <button 
+                      onClick={(e) => handleAddToCart(e, product.id)}
+                      disabled={addToCartMutation.isPending}
+                      className="font-arabic text-sm text-primary uppercase tracking-[0.1em] border-b border-primary/30 pb-1 hover:text-secondary hover:border-secondary lux-transition"
+                      dir="rtl"
                     >
-                      Order Now
-                    </Link>
+                      {addToCartMutation.isPending ? "جاري الإضافة..." : "أضف إلى الحقيبة"}
+                    </button>
                   </div>
                 </div>
               </motion.div>

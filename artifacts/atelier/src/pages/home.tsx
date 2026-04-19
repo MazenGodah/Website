@@ -22,11 +22,11 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <h1 className="font-serif text-6xl md:text-8xl lg:text-9xl tracking-tighter uppercase text-primary mb-4">
-              Dar Noor
+            <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl tracking-tighter uppercase text-primary mb-4">
+              Shaimaa El Moghery
             </h1>
             <h2 className="font-arabic text-4xl md:text-5xl lg:text-6xl text-primary/80" dir="rtl">
-              دار النور
+              شيماء المغري
             </h2>
           </motion.div>
           
@@ -47,7 +47,7 @@ export default function Home() {
       <section className="py-24 bg-primary text-primary-foreground">
         <div className="container mx-auto px-6 mb-16 text-center">
           <h2 className="font-serif text-3xl md:text-4xl tracking-widest uppercase mb-4">Collections</h2>
-          <p className="font-arabic text-xl text-primary-foreground/70 tracking-widest">مجموعاتنا</p>
+          <p className="font-arabic text-xl text-primary-foreground/70 tracking-widest" dir="rtl">مجموعاتنا</p>
         </div>
 
         {isLoading ? (
@@ -81,7 +81,7 @@ export default function Home() {
                       </h3>
                     </div>
                     <div className="overflow-hidden mt-4">
-                      <p className="font-arabic text-2xl md:text-3xl text-white/90 transform -translate-y-8 group-hover:translate-y-0 lux-transition duration-500 delay-75">
+                      <p className="font-arabic text-2xl md:text-3xl text-white/90 transform -translate-y-8 group-hover:translate-y-0 lux-transition duration-500 delay-75" dir="rtl">
                         {category.nameAr}
                       </p>
                     </div>
@@ -108,13 +108,13 @@ export default function Home() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <p className="text-sm font-serif italic text-secondary tracking-widest mb-8">The Dar Noor Promise</p>
+            <p className="text-sm font-serif italic text-secondary tracking-widest mb-8">The Shaimaa El Moghery Promise</p>
             <h2 className="font-serif text-4xl md:text-5xl text-primary leading-tight mb-10">
               Crafted for the woman who speaks volumes without saying a word.
             </h2>
             <div className="w-16 h-[1px] bg-secondary mx-auto mb-10"></div>
             <p className="text-primary/70 leading-relaxed tracking-wide text-lg md:text-xl font-light">
-              Every garment at Dar Noor is a testament to the enduring allure of Middle Eastern elegance. 
+              Every garment at Shaimaa El Moghery is a testament to the enduring allure of Middle Eastern elegance. 
               We source the finest silks, the most delicate lace, and employ master artisans who understand 
               that true luxury lies in the details unseen. We do not make clothes; we craft legacies.
             </p>
